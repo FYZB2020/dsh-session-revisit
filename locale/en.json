@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session revisit",
+    "description": "Adds Recent, Back, and Forward controls at the top right of a conversation. Recent jumps to the session where you last sent a message or a turn finished. The adjacent menu lists recent sessions, searches titles, and opens the earliest session directly. Navigation keeps the last 50 steps locally."
+  }
+}

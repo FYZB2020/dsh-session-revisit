@@ -1,0 +1,15 @@
+# Dependencies (bundled into the release tarball by `npm pack`)
+node_modules/
+
+# Local builds and package output
+*.tgz
+dist/
+coverage/
+*.log
+npm-debug.log*
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="sessionRevisitStroke" x1="5" y1="5" x2="31" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#385e9d"/>
+      <stop offset="1" stop-color="#3f7f8f"/>
+    </linearGradient>
+  </defs>
+  <path d="M29.6 18a11.6 11.6 0 1 1-3.4-8.2" fill="none" stroke="url(#sessionRevisitStroke)" stroke-width="3.1" stroke-linecap="round"/>
+  <path d="M26.3 5.9v5.3h-5.3" fill="none" stroke="#385e9d" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 11.6v7l4.7 2.8" fill="none" stroke="#2f5670" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
