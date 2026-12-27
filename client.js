@@ -652,7 +652,9 @@ window.__ModuleLoader__.load({
         this.workspaces = ctx.get('workspaces')
         this.uiWorkspace = ctx.get('uiWorkspace')
         this.locale = ctx.get('locale')
-        this.sessionStatus = ctx.get('uiSession.sessionStatus')
+        // DSH 0.4 exposes session status on the uiSession service. The old
+        // dotted Cordis service name silently resolved to undefined.
+        this.sessionStatus = ctx.uiSession.sessionStatus
         this.listeners = new Set()
         this.liveRows = []
         this.liveById = new Map()
@@ -1268,7 +1270,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots', 'sessions', 'workspaces', 'uiWorkspace', 'locale', 'uiSession.sessionStatus'],
+      inject: ['slots', 'sessions', 'workspaces', 'uiWorkspace', 'locale', 'uiSession', 'uiSession:sessionStatus'],
       apply(ctx) {
         ctx.effect(() => ctx.locale.register(NS, {
           zh, en, ja: en, es: en, fr: en, de: en, ru: en, pt: en,

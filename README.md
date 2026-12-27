@@ -8,8 +8,8 @@
     <a href="https://github.com/FYZB2020/dsh-session-revisit/issues">Issues</a>
   </p>
   <p>
-    <img alt="DeepSeek Harness ^0.3.0-rc.3" src="https://img.shields.io/badge/DSH-%5E0.3.0--rc.3-385e9d?style=flat-square">
-    <img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-3f7f8f?style=flat-square">
+    <img alt="DeepSeek Harness ^0.4.0-rc.1" src="https://img.shields.io/badge/DSH-%5E0.4.0--rc.1-385e9d?style=flat-square">
+    <img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-3f7f8f?style=flat-square">
     <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-4c7a5b?style=flat-square">
   </p>
 </div>
@@ -68,9 +68,9 @@ When you open the panel, it takes a snapshot of the current rows, their order, a
 
 ## Install
 
-**Requirements:** DeepSeek Harness `^0.3.0-rc.3` with the DSH web/desktop client.
+**Requirements:** DeepSeek Harness `^0.4.0-rc.1` with the DSH web/desktop client. DSH 0.3 users should keep `0.1.0`; `0.2.0` updates the client services for the DSH 0.4 API.
 
-1. Download `dsh-session-revisit-0.1.0.tgz` from [Releases](https://github.com/FYZB2020/dsh-session-revisit/releases). (The original distribution tarball works too.)
+1. Download `dsh-session-revisit-0.2.0.tgz` from [Releases](https://github.com/FYZB2020/dsh-session-revisit/releases).
 2. In DSH, open **Plugin management → Add local plugin** and select the `.tgz` file.
 3. Enable **Session revisit**. The controls appear in the header of any existing conversation.
 
@@ -110,12 +110,13 @@ DSH session events
 | `cordis.patch.yml` | DSH bundle patch that registers the plugin as `session-revisit`. |
 | `icon.svg` | Plugin icon. |
 | `assets/preview-*.svg` | README illustrations. |
+| `tests/*.test.mjs` | Projection and client-compatibility regression tests. |
 
 There is no build step: the client is loaded through DSH’s module loader and the host entry is plain ESM.
 
 ## Status
 
-Version **0.1.0** — initial public release. See [CHANGELOG.md](CHANGELOG.md).
+Version **0.2.0** — compatibility update for DeepSeek Harness 0.4. See [CHANGELOG.md](CHANGELOG.md).
 
 Found a bug or have an idea? Please [open an issue](https://github.com/FYZB2020/dsh-session-revisit/issues). Include your DSH version, the steps to reproduce, and what you expected to happen.
 

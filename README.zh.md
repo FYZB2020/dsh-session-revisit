@@ -8,8 +8,8 @@
     <a href="https://github.com/FYZB2020/dsh-session-revisit/issues">问题反馈</a>
   </p>
   <p>
-    <img alt="DeepSeek Harness ^0.3.0-rc.3" src="https://img.shields.io/badge/DSH-%5E0.3.0--rc.3-385e9d?style=flat-square">
-    <img alt="版本 0.1.0" src="https://img.shields.io/badge/version-0.1.0-3f7f8f?style=flat-square">
+    <img alt="DeepSeek Harness ^0.4.0-rc.1" src="https://img.shields.io/badge/DSH-%5E0.4.0--rc.1-385e9d?style=flat-square">
+    <img alt="版本 0.2.0" src="https://img.shields.io/badge/version-0.2.0-3f7f8f?style=flat-square">
     <img alt="MIT 许可证" src="https://img.shields.io/badge/license-MIT-4c7a5b?style=flat-square">
   </p>
 </div>
@@ -68,9 +68,9 @@ DSH 用久了，会话会越攒越多。只是去另一个会话里查一眼，�
 
 ## 安装
 
-**要求：** DeepSeek Harness `^0.3.0-rc.3`，使用 DSH 的 Web / 桌面客户端界面。
+**要求：** DeepSeek Harness `^0.4.0-rc.1`，使用 DSH 的 Web / 桌面客户端界面。仍在使用 DSH 0.3 的读者请保留 `0.1.0`；`0.2.0` 按 DSH 0.4 的客户端接口更新了会话状态服务。
 
-1. 到 [Releases](https://github.com/FYZB2020/dsh-session-revisit/releases) 下载 `dsh-session-revisit-0.1.0.tgz`（最初的安装包也可以直接使用）。
+1. 到 [Releases](https://github.com/FYZB2020/dsh-session-revisit/releases) 下载 `dsh-session-revisit-0.2.0.tgz`。
 2. 在 DSH 中打开 **插件管理 → 添加本地插件**，选择这个 `.tgz` 文件。
 3. 启用 **会话回访**。打开任意已有会话，标题栏右上角就会出现控件。
 
@@ -110,12 +110,13 @@ DSH 会话事件
 | `cordis.patch.yml` | DSH bundle patch，以 `session-revisit` 注册插件。 |
 | `icon.svg` | 插件图标。 |
 | `assets/preview-*.svg` | README 示意图。 |
+| `tests/*.test.mjs` | 会话投影与客户端兼容性回归测试。 |
 
 没有构建步骤：客户端通过 DSH 的模块加载器载入，Host 入口是纯 ESM。
 
 ## 版本状态
 
-**0.1.0** —— 首个公开版本。更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+**0.2.0** —— 适配 DeepSeek Harness 0.4 的兼容性更新。更新记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 遇到问题或有想法，欢迎 [提交 issue](https://github.com/FYZB2020/dsh-session-revisit/issues)。请附上 DSH 版本、复现步骤，以及你期望看到的结果。
 
